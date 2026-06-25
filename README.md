@@ -1,10 +1,10 @@
-### Hola, soy Rodrigo 👋
+### Hi, I'm Rodrigo 👋
 
-Android Developer de Buenos Aires, Argentina. Construyo apps con Kotlin y Jetpack Compose, y también meto mano en Python y backends cuando hace falta.
+Android Developer from Buenos Aires, Argentina. I build apps with Kotlin and Jetpack Compose, and also work with Python and backends when needed.
 
 ---
 
-## 🚀 Proyectos destacados
+## 🚀 Featured Projects
 
 [![Space Flight News](https://github-readme-stats.vercel.app/api/pin/?username=rodrigo103&repo=space-flight-news-challenge&theme=default)](https://github.com/rodrigo103/space-flight-news-challenge)
 [![Communications Learning System](https://github-readme-stats.vercel.app/api/pin/?username=rodrigo103&repo=communications-learning-system&theme=default)](https://github.com/rodrigo103/communications-learning-system)
@@ -30,7 +30,7 @@ Android Developer de Buenos Aires, Argentina. Construyo apps con Kotlin y Jetpac
 
 ---
 
-## 📫 Contacto
+## 📫 Contact
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigo1videla/)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rodrigo103)
