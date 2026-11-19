@@ -7,6 +7,7 @@ Android Developer from Buenos Aires, Argentina. I build apps with Kotlin and Jet
 ## 🚀 Featured Projects
 
 [![Space Flight News](https://github-readme-stats.vercel.app/api/pin/?username=rodrigo103&repo=space-flight-news-challenge&theme=default)](https://github.com/rodrigo103/space-flight-news-challenge)
+[![Dictate Keyboard](https://github-readme-stats.vercel.app/api/pin/?username=rodrigo103&repo=DictateKeyboard&theme=default)](https://github.com/rodrigo103/DictateKeyboard)
 [![Communications Learning System](https://github-readme-stats.vercel.app/api/pin/?username=rodrigo103&repo=communications-learning-system&theme=default)](https://github.com/rodrigo103/communications-learning-system)
 
 ---
